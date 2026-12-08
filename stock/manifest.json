@@ -50,11 +50,11 @@
   },
   "2026-12": {
    "file": "stock_2026-12.csv.gz",
-   "rows": 2459,
+   "rows": 7382,
    "amount": 0.0,
-   "bytes": 34270
+   "bytes": 96837
   }
  },
- "last_refresh": "2026-12-03T12:56:53Z",
- "total_rows": 185192
+ "last_refresh": "2026-12-08T10:25:52Z",
+ "total_rows": 190115
 }

@@ -136,15 +136,15 @@
    "file": "dn_2026-11.csv.gz",
    "rows": 161650,
    "amount": 945500264.51,
-   "bytes": 2295182
+   "bytes": 2295252
   },
   "2026-12": {
    "file": "dn_2026-12.csv.gz",
-   "rows": 12587,
-   "amount": 93489749.96,
-   "bytes": 191013
+   "rows": 46913,
+   "amount": 268084005.82,
+   "bytes": 699346
   }
  },
- "last_refresh": "2026-12-03T12:55:49Z",
- "total_rows": 2227025
+ "last_refresh": "2026-12-08T10:24:59Z",
+ "total_rows": 2261351
 }
